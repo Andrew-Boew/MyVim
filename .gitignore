@@ -2,7 +2,6 @@
 *.pyc
 *.md
 !README.md
-docs/
 demo/
 uml/*
 !uml/terminal_demo.png
